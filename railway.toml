@@ -1,0 +1,10 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "python bot.py"
+restartPolicyType = "always"
+restartPolicyMaxRetries = 10
+
+[[mounts]]
+mountPath = "/data"
